@@ -108,7 +108,7 @@ It improves coalescing (the lanes read consecutive entries) and shares a long ro
 ## Repository layout
 
 ```
-.
+|
 ├── README.md
 ├── src/spmv.cu                     CUDA program: generator, CPU check, kernels, cuSPARSE, timing
 ├── notebook/SpMV_CSR_GPU.ipynb     Colab notebook that runs everything end to end
