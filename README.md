@@ -1,10 +1,7 @@
 # Sparse Matrix-Vector Multiplication (CSR) on the GPU
 
-Course project for **Parallel and GPU Computing (26ECAC304)**.
 
 We implement sparse matrix-vector multiplication (SpMV) in CUDA using the CSR format, write two GPU kernels (scalar and vector), compare them with NVIDIA's cuSPARSE library, and study how row length and irregular memory access affect speed. Everything runs on a free Google Colab GPU (Tesla T4).
-
-**Authors:** [Arun Hadimani](https://github.com/Arunh8623)
 
 ## Contents
 
